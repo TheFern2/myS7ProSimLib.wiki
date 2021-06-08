@@ -1,6 +1,6 @@
 # Welcome to the myS7ProSimLib wiki!
 
-## Using third party DLL in Unity3d Game Engine by Fernando Balandran
+## Using third party DLL in Unity3d Game Engine by Fernando B.
 Lessons **learned** from trying to interact with a third party DLL in unity3d. I think that many of the links below would probably apply to other scenarios. Many videos online and tutorials talked about creating a DLL from scratch either c# or c++ none of which I needed. Very few talked about actually using a third party native DLL such as the one I needed from Siemens PLC.
 The **solution** was actually quite easy after lots of trial and error, and many more reading through the forums and what not. I used tlbimp.exe to generate a type library DLL, then I placed that into the assets/plugins folder also note on unity3d editor properties that the new DLL is treated as managed code. Note that this particular DLL doesn’t work on 64bit Unity Editor and it threw a COMException. However the new type library DLL works fine in 32bit Unity Editor, I imagine that somewhere in the DLL there is an instruction specifying to work only in 32bit.
 
